@@ -1,0 +1,47 @@
+baseURL = "http://localhost:1313/"
+title = "Hugo1Up"
+languageCode = "en-us"
+theme = "hello-friend-ng"
+
+defaultContentLanguage = "en"
+hasCJKLanguage = false
+
+[params]
+  themeColor = "blue"
+  # themeStyle = "dark"
+
+  description = "lorem ipsum dolor sit amet"
+  author = "Your Name"
+  keywords = ["Website", "Static Site", "Hugo"]
+
+  showMenuItems = 2
+  showFooter = true
+  showPoweredBy = true
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 2
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[build]
+  writeStats = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = true
+    style = "monokai"
